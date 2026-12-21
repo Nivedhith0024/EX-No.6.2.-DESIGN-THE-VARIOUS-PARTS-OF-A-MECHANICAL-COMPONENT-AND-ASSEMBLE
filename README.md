@@ -1,5 +1,4 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:
 
 ## AIM: 
 To design and model the individual 3D parts of a Chair (Seat, Front Legs, Rear Inclined
